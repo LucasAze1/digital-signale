@@ -1,0 +1,6 @@
+{
+  "appId": "com.digitalsignage.app",
+  "appName": "Digital Signage",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
